@@ -1,0 +1,35 @@
+{
+  "version": "0.2.55",
+  "description": "Native taskbar & menu bar AI coding quota monitor, instant account switcher, local read-only tracker & zero-credential MCP.",
+  "homepage": "https://xdd666t.github.io/MoteHalo/",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/xdd666t/MoteHalo/releases/download/v0.2.55/MoteHalo-0.2.55-windows-amd64-portable.zip",
+      "hash": "863f7582360892b0b9577f0d0c27567e922e8bb312d3fa436419ceaeeb9d0fbc"
+    }
+  },
+  "bin": [
+    "MoteHalo.exe",
+    "motehalo-cli.exe"
+  ],
+  "shortcuts": [
+    [
+      "MoteHalo.exe",
+      "MoteHalo"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/xdd666t/MoteHalo"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/xdd666t/MoteHalo/releases/download/v$version/MoteHalo-$version-windows-amd64-portable.zip"
+      }
+    },
+    "hash": {
+      "url": "https://github.com/xdd666t/MoteHalo/releases/download/v$version/SHA256SUMS.txt"
+    }
+  }
+}
